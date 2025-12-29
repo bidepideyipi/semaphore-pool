@@ -1,0 +1,5 @@
+application:
+  semaphore:
+    pool:
+      depth: 100
+      blockTime: 900

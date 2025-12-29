@@ -1,0 +1,11 @@
+application:
+  semaphore:
+    pool:
+      depth: 100
+      blockTime: 900
+      topics:
+        - MQ
+        - CNCCQ
+      ratio:
+        - 0.1
+        - 0.9
